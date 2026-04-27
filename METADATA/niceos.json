@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:unicode-org:icu:*:*:*:*:*:*:*:*",
+      "reason": "github unicode-org/icu"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:icu:icu:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Provides": [
+      "libicu = 77.1-1",
+      "libicu-devel = 77.1-1",
+      "libicu-doc = 77.1-1"
+    ],
+    "Requires": [
+      "icu = 77.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/icu@77.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "26c604c97d873c20c2995fcb90dcd41c9e2a5dd6f2ea1aeb784caccc51489936",
+  "metadata_format": 2,
+  "package_dir": "icu",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/icu.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "icu4c-77_1-src.tgz",
+        "gost12": "81bc2433c8f01de26042f07a79551897eb020b788a2a364f0df4b7daa4d2a75d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "icu4c-77_1-src.tgz",
+        "remote_url": "https://github.com/unicode-org/icu/releases/download/release-77-1/icu4c-77_1-src.tgz",
+        "sha256": "588e431f77327c39031ffbb8843c0e3bc122c211374485fa87dc5f3faff24061",
+        "size": 27384265,
+        "token": "https://github.com/unicode-org/icu/releases/download/release-77-1/icu4c-77_1-src.tgz",
+        "wanted": "icu4c-77_1-src.tgz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "77.1-1",
+    "gost12": "52a85e7abd99b86f7c929a14aaf5a93312513a0ba192ea1b4f82f9c33ba72cbf",
+    "license": "Unicode-DFS-2016 AND BSD-2-Clause AND BSD-3-Clause AND NAIST-2003 AND LicenseRef-Fedora-Public-Domain",
+    "name_tag": "icu",
+    "preprocessed_sha256": "6ce477e7ae02ad684f89a12f0c9f57e3e7d59ca1e6a81a0c63c8c481c93e84fb",
+    "release": "1",
+    "sha256": "2a815f85da5a1e2829f4e6cf15384090ef3a841f2cf775dcc4e2212b51e1bef3",
+    "summary": "International Components for Unicode (ICU) libraries and tools",
+    "url": "http://www.icu-project.org",
+    "version": "77.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "unicode-org/icu"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "www.icu-project.org"
+    ]
+  }
+}

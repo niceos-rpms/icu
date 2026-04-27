@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.icu-project.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Unicode-DFS-2016 AND BSD-2-Clause AND BSD-3-Clause AND NAIST-2003 AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "icu",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "icu"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "77.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2a815f85da5a1e2829f4e6cf15384090ef3a841f2cf775dcc4e2212b51e1bef3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "26c604c97d873c20c2995fcb90dcd41c9e2a5dd6f2ea1aeb784caccc51489936"
+        }
+      ],
+      "purl": "pkg:rpm/icu@77.1-1",
+      "type": "library",
+      "version": "77.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "588e431f77327c39031ffbb8843c0e3bc122c211374485fa87dc5f3faff24061"
+        }
+      ],
+      "name": "icu4c-77_1-src.tgz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/unicode-org/icu/releases/download/release-77-1/icu4c-77_1-src.tgz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "icu4c-77_1-src.tgz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.icu-project.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Unicode-DFS-2016 AND BSD-2-Clause AND BSD-3-Clause AND NAIST-2003 AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "icu",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "icu"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "77.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2a815f85da5a1e2829f4e6cf15384090ef3a841f2cf775dcc4e2212b51e1bef3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "26c604c97d873c20c2995fcb90dcd41c9e2a5dd6f2ea1aeb784caccc51489936"
+        }
+      ],
+      "purl": "pkg:rpm/icu@77.1-1",
+      "type": "library",
+      "version": "77.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
